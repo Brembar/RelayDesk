@@ -1,0 +1,25 @@
+{
+  "name": "selection-export",
+  "displayName": "RelayDesk selection metadata",
+  "description": "Export active editor metadata to a local RelayDesk snapshot on request.",
+  "publisher": "relaydesk",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "extensionKind": [
+    "ui"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onCommand:relaydesk.exportSelection"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "relaydesk.exportSelection",
+        "title": "RelayDesk: Export Selection Metadata"
+      }
+    ]
+  }
+}
