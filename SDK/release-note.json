@@ -1,0 +1,15 @@
+{
+  "Format": "RelayDesk.Extension.1",
+  "Id": "sample.release-note",
+  "Name": "Draft release notes",
+  "Author": "RelayDesk",
+  "Version": "1.0.0",
+  "Description": "Convert tested changes and limitations into concise notes for a selected audience.",
+  "Output": "Draft",
+  "Fields": [
+    { "Key": "audience", "Label": "Who will read this?", "Multiline": false },
+    { "Key": "verified", "Label": "Changes you have verified", "Multiline": true },
+    { "Key": "gaps", "Label": "Known limitations", "Multiline": true }
+  ],
+  "Template": "Draft short release notes for {{audience}}. Explain how to use each change. Include the limitations. Do not infer any additional features.\n\nVerified changes\n{{verified}}\n\nKnown limitations\n{{gaps}}"
+}
